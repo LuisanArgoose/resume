@@ -1,9 +1,10 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.12.7)  7 DEC 2026 12:58
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.12.7)  7 DEC 2026 15:08
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./resume.tex
-(resume.tex
+**C:/Users/Developer/source/repos/resume/resume.tex
+(C:/Users/Developer/source/repos/resume/resume.tex
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-11-26>
 (C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
@@ -521,14 +522,14 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
 * modes: 
-* h-part:(L,W,R)=(54.06006pt, 489.38776pt, 54.06006pt)
+* h-part:(L,W,R)=(42.67912pt, 512.14963pt, 42.67912pt)
 * v-part:(T,H,B)=(48.36958pt, 748.30768pt, 48.36958pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
-* \textwidth=489.38776pt
+* \textwidth=512.14963pt
 * \textheight=748.30768pt
-* \oddsidemargin=-18.20993pt
-* \evensidemargin=-18.20993pt
+* \oddsidemargin=-29.59087pt
+* \evensidemargin=-29.59087pt
 * \topmargin=-60.9004pt
 * \headheight=12.0pt
 * \headsep=25.0pt
@@ -579,28 +580,26 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 (RS)
 ) [1
 
-] (resume.aux)
+]
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `lmtt' (encoding: TU).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+ [2] (resume.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-11-26>
  ***********
-
-
-Package rerunfilecheck Warning: File `resume.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `resume.out':
-(rerunfilecheck)             Before: D11CF37CDDE9643D60EFFB1A6DE34240;780
-(rerunfilecheck)             After:  370A9CCBA94992E11A47019908A2E610;688.
+Package rerunfilecheck Info: File `resume.out' has not changed.
+(rerunfilecheck)             Checksum: FA0B76BFDACAC9EE9AF7D9855860EA36;456.
  ) 
 Here is how much of TeX's memory you used:
- 15285 strings out of 402352
- 295692 string characters out of 5430412
- 821917 words of memory out of 5000000
- 44490 multiletter control sequences out of 15000+600000
- 631860 words of font info for 84 fonts, out of 8000000 for 9000
+ 15297 strings out of 402352
+ 295990 string characters out of 5430412
+ 827917 words of memory out of 5000000
+ 44499 multiletter control sequences out of 15000+600000
+ 631868 words of font info for 85 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 71i,8n,93p,1005b,340s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 71i,8n,93p,1042b,472s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on resume.pdf (1 page).
+Output written on resume.pdf (2 pages).
