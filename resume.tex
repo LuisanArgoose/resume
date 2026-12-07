@@ -1,0 +1,131 @@
+% =====================================================================
+%  РЕЗЮМЕ — минималистичный современный стиль
+%  Движок компиляции: XeLaTeX (обязательно, не pdfLaTeX!)
+%  Сборка:  xelatex resume.tex   (запустить 2 раза для корректных ссылок)
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+% --- Шрифты (нужен шрифт с кириллицей) ------------------------------
+\usepackage{fontspec}
+% Segoe UI — современный гротеск, встроен в Windows, есть кириллица.
+% Альтернативы: PT Sans, Calibri, Arial.
+\setmainfont{Segoe UI}
+\setsansfont{Segoe UI}
+
+% --- Языки ----------------------------------------------------------
+\usepackage{polyglossia}
+\setdefaultlanguage{russian}
+\setotherlanguage{english}
+
+% --- Вёрстка страницы ----------------------------------------------
+\usepackage[top=1.7cm,bottom=1.7cm,left=1.9cm,right=1.9cm]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% --- Цвета ----------------------------------------------------------
+\usepackage{xcolor}
+\definecolor{accent}{HTML}{2B4C6F}   % графитово-синий акцент
+\definecolor{muted}{HTML}{6B7280}    % приглушённый серый
+\definecolor{line}{HTML}{D9DDE3}     % тонкие линии
+
+% --- Прочие пакеты --------------------------------------------------
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfsubject={Резюме}}
+
+% Списки
+\setlist[itemize]{leftmargin=1.1em,labelsep=0.55em,itemsep=2.5pt,topsep=3pt,parsep=0pt,
+  label={\textcolor{accent}{\small$\bullet$}}}
+
+% --- Заголовки секций (минимализм: разрежённые капсы + тонкая линия)-
+\titleformat{\section}
+  {\normalfont\sffamily\bfseries\color{accent}}
+  {}{0em}
+  {\MakeUppercase}
+  [{\vspace{1pt}\color{line}\titlerule[0.7pt]}]
+\titlespacing*{\section}{0pt}{1.4em}{0.6em}
+\setcounter{secnumdepth}{0}
+
+% --- Вспомогательные команды ---------------------------------------
+\newcommand{\sep}{\enspace\textcolor{line}{\textbar}\enspace}
+
+% Запись: #1 — организация (с переносом), #2 — роль/специальность, #3 — период (справа)
+\newcommand{\Entry}[3]{%
+  \vspace{4pt}%
+  \noindent
+  \begin{tabularx}{\linewidth}{@{}X@{\hspace{1em}}r@{}}
+    {\bfseries #1} & {\color{muted}\small #3} \\
+  \end{tabularx}\par
+  \noindent{\color{accent}#2}\par
+}
+
+% =====================================================================
+\begin{document}
+\pagestyle{empty}
+
+% ------------------------------ ШАПКА --------------------------------
+{\sffamily\Huge\bfseries\color{accent} Лузан Роман\par}
+\vspace{2pt}
+{\large Middle .NET Fullstack / Next.js разработчик\par}
+\vspace{4pt}
+{\color{muted}\small
+  +7 921 913 11 37\sep\href{mailto:r.luzan@yandex.ru}{r.luzan@yandex.ru}\sep
+  \href{https://github.com/luisanargoose}{github.com/luisanargoose}\sep
+  \href{https://t.me/LuisanArgoose}{tg: LuisanArgoose}\par}
+\vspace{1pt}
+{\color{muted}\small Санкт-Петербург\sep Готов к переезду\sep Готов к удалёнке\par}
+
+% ----------------------------- НАВЫКИ --------------------------------
+\section{Навыки}
+\begin{itemize}
+  \item \textbf{Языки и платформы:} ...                              % <-- заполнить
+  \item \textbf{Фреймворки и библиотеки:} ...
+  \item \textbf{Базы данных:} ...
+  \item \textbf{Инструменты:} ...
+  \item \textbf{Языки общения:} русский (родной), английский (B2)
+\end{itemize}
+
+% --------------------------- ОПЫТ РАБОТЫ -----------------------------
+\section{Опыт работы}
+
+\Entry{Компания, отрасль}{Должность}{мм. гггг -- мм. гггг}          % <-- заполнить
+\begin{itemize}
+  \item Достижение или обязанность, с измеримым результатом.
+  \item Ещё один пункт с конкретикой и цифрами.
+\end{itemize}
+
+\Entry{Компания, отрасль}{Должность}{мм. гггг -- мм. гггг}
+\begin{itemize}
+  \item Пункт описания.
+\end{itemize}
+
+% ----------------------------- ПРОЕКТЫ -------------------------------
+\section{Проекты}
+
+\Entry{Название проекта}{Стек / роль}{гггг}
+\begin{itemize}
+  \item Что делает проект и ваша роль в нём.
+  \item Ссылка: \href{https://example.com}{example.com}.
+\end{itemize}
+
+% --------------------------- ОБРАЗОВАНИЕ -----------------------------
+\section{Образование}
+
+\Entry{Санкт-Петербургский политехнический университет Петра Великого}{Институт компьютерных наук и кибербезопасности, 09.03.04 «Программная инженерия»}{3 курс, окончание 2027}
+
+\Entry{Санкт-Петербургский политехнический университет Петра Великого}{Институт среднего профессионального образования, 09.02.07 «Информационные системы и программирование»}{2019 -- 2023}
+
+% ---------------------------- ЯЗЫКИ ----------------------------------
+\section{Языки}
+Русский --- родной\sep Английский --- B2 (Upper-Intermediate)        % <-- уточнить
+
+% ------------------------- ДОПОЛНИТЕЛЬНО -----------------------------
+\section{Дополнительно}
+\begin{itemize}
+  \item Сертификаты, курсы, публикации, участие в сообществах.       % <-- заполнить
+\end{itemize}
+
+\end{document}

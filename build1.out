@@ -1,0 +1,117 @@
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex.fmt)
+ restricted \write18 enabled.
+entering extended mode
+(resume.tex
+LaTeX2e <2026-11-01>
+L3 programming layer <2026-11-26>
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/base\article.cls
+Document Class: article 2026-06-04 v1.4n Standard LaTeX document class
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.s
+ty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-x
+etex.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.c
+fg)))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\polyglo
+ssia.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.s
+ty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-l
+atex.ldf))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-r
+ussian.ldf
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\xpg-cyr
+illicnumbers.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/babel\cyrl2uni.de
+f)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\babelsh
+.def))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-e
+nglish.ldf)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.s
+ty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty)
+
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.c
+fg))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.
+cfg)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.
+def)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.
+ltx))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.s
+ty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.s
+ty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype
+.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype
+-xetex.def)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype
+.cfg))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.s
+ty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys
+.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvde
+finekeys.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfesca
+pe.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.s
+ty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftex
+cmds.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infware
+rr.sty)))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/nameref\nameref.sty
+
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.s
+ty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\ge
+ttitlestring.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions
+.sty)))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringe
+nc.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.s
+ty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty)
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigint
+calc.sty)))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\reru
+nfilecheck.sty
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uni
+quecounter.sty)))
+(C:\Users\Developer\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\l3backend-
+xetex.def)
+No file resume.aux.
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+[1] (resume.aux)
+
+Package rerunfilecheck Warning: File `resume.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+Output written on resume.pdf (1 page).
+Transcript written on resume.log.
